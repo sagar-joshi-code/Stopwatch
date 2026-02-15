@@ -1,7 +1,5 @@
-const startBtn = document.getElementById("start");
-const stopBtn = document.getElementById("stop");
-const resetBtn = document.getElementById("reset");
+let minute = 0;
+let second = 0;
+let intervalId = null;
 
-startBtn.addEventListener("click", () => {
-  
-})
+const startBtn=document.getElementById("")
