@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <style>
+      body {
+        background-color: #f0f8ff; /* light blue background */
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .stopwatch-card {
+        background-color: #ffffff;
+        padding: 40px 50px;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        text-align: center;
+      }
+
+      #time {
+        font-size: 60px;
+        margin-bottom: 30px;
+        color: #00796b;
+      }
+
+      .btn-group {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+      }
+
+      button {
+        padding: 12px 25px;
+        font-size: 18px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.1s, box-shadow 0.1s;
+      }
+
+      button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+      }
+
+      #start {
+        background-color: #4caf50;
+        color: white;
+      }
+      #stop {
+        background-color: #f44336;
+        color: white;
+      }
+      #reset {
+        background-color: #2196f3;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stopwatch-card">
+      <h1 id="time">00:00</h1>
+      <div class="btn-group">
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
